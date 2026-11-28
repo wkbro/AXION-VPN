@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![AXION VPN Banner](axion_logo.ico)
+![AXION VPN Banner](axion_preview.png)
 
 ### **Next-Gen Cyberpunk VPN Client for Windows**
 *Быстрый, стильный и полностью кастомизируемый VPN-клиент на базе мощного ядра Xray Core.*
